@@ -279,3 +279,19 @@ body {
   color: #060913;
   border-color: #38bdf8;
 }
+@media (max-width: 768px) {
+  body {
+    overflow: auto;
+  }
+
+  #scene {
+    perspective: 900px;
+  }
+
+  .element,
+  .card,
+  [class*="element"] {
+    transform: scale(0.68);
+    transform-origin: center center;
+  }
+}
