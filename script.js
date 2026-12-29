@@ -167,16 +167,17 @@ function randomStartTransform() {
 }
 
 function getLayoutTransform(elData, index, total, mode) {
+  const s = window.innerWidth <= 768 ? 0.55 : 1;
   if (mode === "table") {
-    const gapX = 128;
-    const gapY = 158;
+    const gapX = 128 * s;
+    const gapY = 158 * s;
     const x = (elData.col - 9.5) * gapX;
     const y = (elData.row - 5.4) * gapY;
     return { x, y, z: 0, rx: 0, ry: 0 };
   }
 
   if (mode === "sphere") {
-    const radius = 640;
+    const radius = 640 * s;
     const phi = Math.acos(-1 + (2 * index + 1) / total);
     const theta = Math.sqrt(total * Math.PI) * phi;
     const x = radius * Math.cos(theta) * Math.sin(phi);
@@ -188,12 +189,12 @@ function getLayoutTransform(elData, index, total, mode) {
   }
 
   if (mode === "helix") {
-    const radius = 520;
+    const radius = 520 * s;
     const angleStep = 0.28;
     const theta = index * angleStep;
     const x = radius * Math.cos(theta);
     const z = radius * Math.sin(theta);
-    const y = (index - total / 2) * 14;
+    const y = (index - total / 2) * 14 * s;
     const ry = (-theta * 180) / Math.PI - 90;
     return { x, y, z, rx: 0, ry };
   }
@@ -201,9 +202,9 @@ function getLayoutTransform(elData, index, total, mode) {
   // grid (5x5x5)
   const cols = 5;
   const rows = 5;
-  const spacingX = 210;
-  const spacingY = 210;
-  const spacingZ = 240;
+  const spacingX = 210 * s;
+  const spacingY = 210 * s;
+  const spacingZ = 240 * s;
   const gx = index % cols;
   const gy = Math.floor(index / cols) % rows;
   const gz = Math.floor(index / (cols * rows));
