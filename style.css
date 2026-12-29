@@ -286,3 +286,11 @@ body {
     touch-action: pinch-zoom;
   }
 }
+@media (max-width: 768px){
+  #scene,
+  #camera,
+  #elements-container{
+    touch-action: pinch-zoom;
+    backface-visibility: visible;
+  }
+}
