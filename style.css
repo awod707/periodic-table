@@ -283,21 +283,18 @@ body {
   html,
   body {
     overflow: auto !important;
-    touch-action: manipulation;
+    touch-action: pan-x pan-y pinch-zoom !important;
   }
 
-  #scene {
-    perspective: 700px !important;
-  }
-
+  #scene,
   #camera,
   #elements-container {
-    transform-origin: center center;
+    touch-action: pan-x pan-y pinch-zoom !important;
   }
 
   .element,
   .card,
   [class*="element"] {
-    scale: 0.45;
+    scale: 1;
   }
 }
