@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Periodic Table</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main id="scene">
+        <div id="camera">
+            <div id="elements-container"></div>
+        </div>
+    </main>
+    <nav id="controls" aria-label="Layout modes">
+        <button type="button" class="mode-btn active" data-mode="table">table</button>
+        <button type="button" class="mode-btn" data-mode="sphere">sphere</button>
+        <button type="button" class="mode-btn" data-mode="helix">helix</button>
+        <button type="button" class="mode-btn" data-mode="grid">grid</button>
+    </nav>
+    
+    <template id="element">
+        <div class="element" data-color="">
+            <div class="element-number"></div>
+            <div class="element-symbol"></div>
+            <div class="element-title"></div>
+            <div class="element-description"></div>
+        </div>
+    </template>
+    
+    
+    <aside id="element-modal" class="hidden" aria-hidden="true">
+        <div id="modal-backdrop"></div>
+        <div id="modal-card" class="element" data-color="">
+            <button type="button" id="close-modal" aria-label="close">&times;</button>
+            <div id="modal-number" class="element-number"></div>
+            <div id="modal-symbol" class="element-symbol"></div>
+            <div id="modal-title" class="element-title"></div>
+            <div id="modal-category" class="element-description"></div>
+        </div>
+    </aside>     
+    <script src="script.js"></script>   
+</body>
+</html>
