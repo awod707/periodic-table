@@ -279,22 +279,4 @@ body {
   color: #060913;
   border-color: #38bdf8;
 }
-@media (max-width: 768px) {
-  html,
-  body {
-    overflow: auto !important;
-    touch-action: pan-x pan-y pinch-zoom !important;
-  }
 
-  #scene,
-  #camera,
-  #elements-container {
-    touch-action: pan-x pan-y pinch-zoom !important;
-  }
-
-  .element,
-  .card,
-  [class*="element"] {
-    scale: 1;
-  }
-}
