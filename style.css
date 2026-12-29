@@ -287,10 +287,8 @@ body {
   }
 }
 @media (max-width: 768px){
-  #scene,
-  #camera,
-  #elements-container{
-    touch-action: pinch-zoom;
-    backface-visibility: visible;
+  #scene{
+    transform: scale(0.45);
+    transform-origin: center center;
   }
 }
