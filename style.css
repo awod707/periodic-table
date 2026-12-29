@@ -295,3 +295,18 @@ body {
     transform-origin: center center;
   }
 }
+@media (max-width: 768px) {
+  #modal-card {
+    height: auto;
+    min-height: 300px;
+  }
+
+  #modal-card #modal-category {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #e2e8f0;
+  }
+}
