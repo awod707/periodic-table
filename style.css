@@ -280,18 +280,24 @@ body {
   border-color: #38bdf8;
 }
 @media (max-width: 768px) {
+  html,
   body {
-    overflow: auto;
+    overflow: auto !important;
+    touch-action: manipulation;
   }
 
   #scene {
-    perspective: 900px;
+    perspective: 700px !important;
+  }
+
+  #camera,
+  #elements-container {
+    transform-origin: center center;
   }
 
   .element,
   .card,
   [class*="element"] {
-    transform: scale(0.68);
-    transform-origin: center center;
+    scale: 0.45;
   }
 }
