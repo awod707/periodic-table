@@ -279,4 +279,10 @@ body {
   color: #060913;
   border-color: #38bdf8;
 }
-
+@media (max-width: 768px){
+  #scene,
+  #camera,
+  #elements-container{
+    touch-action: pinch-zoom;
+  }
+}
